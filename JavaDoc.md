@@ -1,5 +1,9 @@
-javadoc [packages|source-files] [options][@files]
+# Narzędzie JavaDoc
 
-javadoc MojaKlasa.java
+**Link:**  
+https://docs.oracle.com/javase/9/javadoc/javadoc-command.htm
 
-javadoc *.java
+## Instalacja
+To narzędzie jest dostarczane wraz z JDK przez firmę Oracle.
+
+## Użycie
