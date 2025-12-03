@@ -14,4 +14,5 @@ javadoc MojaKlasa.java
 javadoc *.java
 
 ### Wynik
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/81fffbf5-de20-4095-8134-94a0ea7ee0a1" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/54e8ad01-b7ad-42bf-9bf4-e39d68ee65fa" />
+
