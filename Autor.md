@@ -9,3 +9,4 @@
 **School:** ZSE, room 201, 2-floor
 
 **Link RtD:** 
+https://zse-4tppp-rtd.readthedocs.io/en/latest/
